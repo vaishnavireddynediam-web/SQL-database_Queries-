@@ -1,0 +1,242 @@
+/*CREATE DATABASE  jdbc_student_db;
+USE jdbc_student_db;
+CREATE TABLE  students (
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100) NOT NULL,
+email VARCHAR(100) UNIQUE,
+age INT,
+course VARCHAR(100)
+);*/
+/*INSERT INTO students(name,email,age,course)VALUES
+('Vaishu', 'vaishu@gmail.com', 20,'Java'),
+('Vijay', 'vijay@gmail.com', 21,'python'),
+('Mouli', 'mouli@gmail.com', 20,'c++')*/
+/*select * from student;*/
+/*USE jdbc_student_db;
+CREATE TABLE student(
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100) NOT NULL,
+roll_no VARCHAR(100),
+Marks INt 
+);*/
+/*select * from students;*/
+/*USE jdbc_student_db;
+select * from student;*/
+/*USE jdbc_student_db;
+SELECT * FROM students;*/
+/*UPDATE students
+SET name = 'Spring Boot'
+WHERE id = 2;*/
+/*USE jdbc_student_db;
+SELECT * FROM students;*/
+/*CREATE DATABASE  jdbc_students_database;
+USE jdbc_students_database;
+CREATE TABLE  students (
+id INT PRIMARY KEY AUTO_INCREMENT,
+name VARCHAR(100) NOT NULL,
+email VARCHAR(100) UNIQUE,
+age INT,
+course VARCHAR(100)
+);*/
+/*INSERT INTO students(name,email,age,course)VALUES
+('Vaishu', 'vaishu@gmail.com', 20,'Java'),
+('Vijay', 'vijay@gmail.com', 21,'python'),
+('Mouli', 'mouli@gmail.com', 20,'c++')*/
+/*select * from student;*/
+/*USE jdbc_student_db;
+select * from students;*/
+/*CREATE DATABASE  jdbc_students_database;
+USE jdbc_students_database;
+INSERT INTO student(name,email,age,course)VALUES
+('Vaishu', 'vaishu@gmail.com', 20,'Java'),
+('Vijay', 'vijay@gmail.com', 21,'python'),
+('Mouli', 'mouli@gmail.com', 20,'c++')*/
+/*USE jdbc_students_database;
+select * from student;*/
+
+
+/*CREATE DATABASE collegeDB;*/
+/*USE collegeDB;
+CREATE TABLE student1(
+id INT PRIMARY KEY ,
+name VARCHAR(50),
+age INT,
+marks DECIMAL(5,2)
+);*/
+
+/*USE collegeDB;
+INSERT INTO student1(id,name,age,marks)
+VALUES
+(001,'Vaishu', 20,98),
+(002,'Vijay', 21,96),
+(003,'Mouli', 20,90);
+/*USE collegeDB;*/
+
+/*select * from student1;*/
+/*select name,marks from student1;*/
+
+
+/*USE House;
+CREATE TABLE house(
+House_no INT,
+House_name VARCHAR(50),
+pincode int
+);
+INSERT INTO house(House_no,House_name,pincode)
+VALUES*/
+
+
+
+
+
+/*SET SQL_SAFE_UPDATES = 0;*/
+/*UPDATE student1
+SET marks=99
+WHERE id=002;
+/*SET SQL_SAFE_UPDATES = 1;*/
+/*select * from student1;*/
+
+
+/*USE collegeDB;
+DELETE FROM student1
+WHERE id=003;
+select * from student1;*/
+
+/*ALTER TABLE student1
+ADD email1 VARCHAR(100);
+select * from student1;*/
+
+-- ALTER TABLE student1
+-- MODIFY email VARCHAR(1000);
+-- desc student1;
+  
+ --  ALTER TABLE student1
+--   RENAME COLUMN name TO Student_name;
+--   desc student1;
+
+-- ALTER TABLE student1
+-- DROP COLUMN email1;
+-- desc student1;
+
+-- ALTER TABLE student1
+-- ADD email1 VARCHAR(100);
+-- select * from student1;
+
+-- TRUNCATE TABLE student1;
+-- DROP DATABASE collegeDB;
+-- desc student;
+
+
+
+
+
+-- CREATE DATABASE CompanyDB;
+USE CompanyDB;
+-- CREATE TABLE Employee(
+-- Emp_id INT  PRIMARY KEY,
+-- Emp_name VARCHAR(100),
+-- Emp_age INT,
+-- Emp_dept VARCHAR(100),
+-- Emp_salary INT
+-- );
+
+-- INSERT INTO Employee(Emp_id ,Emp_name,Emp_age,Emp_dept ,Emp_salary)
+-- VALUES
+-- (101,'vaishu',19,'CSE',100000),
+-- (102,'vijay',23,'ECE',1200000),
+-- (103,'mouli',21,'CSE',98000),
+-- (104,'sai',22,'EEE',90000),
+-- (105,'Bindu',24,'CSE',50000)
+
+-- select * from Employee;
+
+-- UPDATE Employee
+-- SET Emp_salary=45000
+-- WHERE Emp_id=103;
+-- select * from Employee;
+-- ALTER TABLE Employee
+-- ADD email VARCHAR(100);
+-- desc Employee;
+
+-- DELETE FROM Employee
+-- WHERE Emp_id=105;
+-- desc Employee;
+
+
+-- CREATE TABLE Person(
+-- person_id INT PRIMARY KEY,
+-- name VARCHAR(50)
+-- );
+-- CREATE TABLE Passport(
+-- passport_id INT PRIMARY KEY,
+-- pasport_nunmber VARCHAR(100),
+-- person_id INT UNIQUE,
+-- FOREIGN KEY (person_id)
+-- REFERENCES Person(person_id)
+-- ); 
+
+-- INSERT INTO Person(person_id,name)value
+-- (1,'Vaishu'),
+-- (2,'Vijay');
+
+-- INSERT INTO Passport
+-- VALUES
+-- (101,'IND123456',1),
+-- (102,'IND78909',2);
+
+-- select * from Passport;
+
+
+
+-- CREATE TABLE Department2(
+-- dept_id INT ,
+-- dept_name VARCHAR(50)
+-- );
+-- CREATE TABLE Employee3(
+-- emp_id INT ,
+-- emp_name VARCHAR(50),
+-- salary DECIMAL(10,2),
+-- dept_id INT,
+-- FOREIGN KEY(dept_id)
+-- REFERENCES Department(dept_id)
+-- );
+
+
+-- INSERT INTO Department2(dept_id,dept_name)
+-- VALUES
+-- (10,'IT'),
+-- (20,'HR');
+
+--  INSERT INTO Employee3(emp_id,emp_name,salary,dept_id)
+--  VALUES 
+-- (101,'VIJAY',1500000,10),
+-- (102,'VAISHU',1600000,10),
+-- (103,'MOULI',1200000,20),
+-- (104,'PREMI',300000,30);
+-- select * from Employee1;
+
+
+
+-- CREATE TABLE Student2(
+-- std_id INT,
+-- name  VARCHAR(50)NOT NULL,
+-- age INT
+-- );
+
+-- INSERT INTO Student2
+-- VALUES(101,'Rahul',21);
+-- INSERT INTO Student2
+-- VALUES(101,NULL,21);
+
+
+-- CREATE TABLE Employee41(
+-- emp_id INT PRIMARY KEY,
+-- emp_name VARCHAR(50),
+-- city VARCHAR(50) DEFAULT 'BANGALORE'
+-- );
+-- INSERT INTO Employee41
+-- (emp_id,emp_name,city)
+-- VALUES
+-- (199,'RAHUL','TPT');
+
+
